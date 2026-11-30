@@ -1,0 +1,11 @@
+===== MEMORY PRESSURE BASELINE =====
+Original experiment date: 22.11.2026
+Recapture date:
+Mon Nov 30 01:24:37 PM UTC 2026
+
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       583Mi       2.2Gi       1.6Mi       715Mi       2.7Gi
+Swap:          3.8Gi          0B       3.8Gi
+
+NAME      TYPE SIZE USED PRIO
+/swap.img file 3.8G   0B   -1

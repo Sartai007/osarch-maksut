@@ -1,0 +1,37 @@
+Nov 30 13:30:11 lab01 kernel: workqueue: blk_mq_run_work_fn hogged CPU for >10000us 5 times, consider switching to WQ_UNBOUND
+Nov 30 13:30:19 lab01 kernel: workqueue: blk_mq_run_work_fn hogged CPU for >10000us 7 times, consider switching to WQ_UNBOUND
+Nov 30 13:30:45 lab01 kernel: workqueue: blk_mq_run_work_fn hogged CPU for >10000us 11 times, consider switching to WQ_UNBOUND
+Nov 30 13:31:07 lab01 kernel: workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 4 times, consider switching to WQ_UNBOUND
+Nov 30 13:31:07 lab01 kernel: python3 invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=0
+Nov 30 13:31:07 lab01 kernel: CPU: 1 UID: 1000 PID: 3385 Comm: python3 Not tainted 7.0.0-44-generic #44-Ubuntu PREEMPT(lazy) 
+Nov 30 13:31:07 lab01 kernel: Hardware name: VMware, Inc. VMware Virtual Platform/440BX Desktop Reference Platform, BIOS 6.00 02/17/2026
+Nov 30 13:31:07 lab01 kernel: Call Trace:
+Nov 30 13:31:07 lab01 kernel:  <TASK>
+Nov 30 13:31:07 lab01 kernel:  show_stack+0x49/0x60
+Nov 30 13:31:07 lab01 kernel:  dump_stack_lvl+0x5f/0x90
+Nov 30 13:31:07 lab01 kernel:  dump_stack+0x10/0x18
+Nov 30 13:31:07 lab01 kernel:  dump_header+0x48/0x1c7
+Nov 30 13:31:07 lab01 kernel:  oom_kill_process.cold+0x8/0xac
+Nov 30 13:31:07 lab01 kernel:  out_of_memory+0xff/0x2b0
+Nov 30 13:31:07 lab01 kernel:  __alloc_pages_may_oom+0x10a/0x1d0
+Nov 30 13:31:07 lab01 kernel:  __alloc_pages_slowpath.constprop.0+0x413/0x9f0
+Nov 30 13:31:07 lab01 kernel:  __alloc_frozen_pages_noprof+0x327/0x360
+Nov 30 13:31:07 lab01 kernel:  alloc_pages_mpol+0x88/0x1b0
+Nov 30 13:31:07 lab01 kernel:  folio_alloc_noprof+0x62/0x100
+Nov 30 13:31:07 lab01 kernel:  filemap_alloc_folio_noprof+0x61/0x80
+Nov 30 13:31:07 lab01 kernel:  __filemap_get_folio_mpol+0x201/0x340
+Nov 30 13:31:07 lab01 kernel:  filemap_fault+0x112/0xce0
+Nov 30 13:31:07 lab01 kernel:  ? filemap_map_pages+0x2f8/0x440
+Nov 30 13:31:07 lab01 kernel:  __do_fault+0x3c/0x1e0
+Nov 30 13:31:07 lab01 kernel:  do_read_fault+0x12f/0x280
+--
+Nov 30 13:31:07 lab01 kernel: [   2691]  1000  2691     5645      825       86      739         0    86016      535           100 systemd
+Nov 30 13:31:07 lab01 kernel: [   2705]  1000  2705     5754      237        0      237         0    81920      504           100 (sd-pam)
+Nov 30 13:31:07 lab01 kernel: [   2735]  1000  2735     2214      539        0      539         0    65536      419             0 bash
+Nov 30 13:31:07 lab01 kernel: [   2926]     0  2926   125940      946       58      888         0   278528     1993             0 fwupd
+Nov 30 13:31:07 lab01 kernel: [   2935]     0  2935    79650      898       15      883         0   135168      453             0 upowerd
+Nov 30 13:31:07 lab01 kernel: [   3385]  1000  3385  1738139   770342   769737      605         0 13971456   964503             0 python3
+Nov 30 13:31:07 lab01 kernel: oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/user.slice/user-1000.slice/session-1.scope,task=python3,pid=3385,uid=1000
+Nov 30 13:31:07 lab01 kernel: Out of memory: Killed process 3385 (python3) total-vm:6952556kB, anon-rss:3078948kB, file-rss:2420kB, shmem-rss:0kB, UID:1000 pgtables:13644kB oom_score_adj:0
+Nov 30 13:31:07 lab01 systemd-journald[710]: Under memory pressure, flushing caches.
+Nov 30 13:31:08 lab01 systemd-journald[710]: Under memory pressure, flushing caches.

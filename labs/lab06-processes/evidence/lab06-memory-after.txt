@@ -1,0 +1,11 @@
+===== MEMORY PRESSURE AFTER =====
+Original experiment date: 22.11.2026
+Recapture date:
+Mon Nov 30 01:35:29 PM UTC 2026
+
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       444Mi       2.9Gi        36Ki       142Mi       2.8Gi
+Swap:          3.8Gi        92Mi       3.7Gi
+
+NAME      TYPE SIZE  USED PRIO
+/swap.img file 3.8G 92.6M   -1

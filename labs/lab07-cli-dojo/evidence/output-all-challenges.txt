@@ -1,0 +1,431 @@
+===== #01 ===== 
+C:\dojo
+===== #02 ===== 
+desktop-qj667jg\sartai
+===== #04 ===== 
+dojo started
+08:52
+===== #05 ===== 
+C:\Windows\System32\PING.EXE
+===== #06 ===== 
+   Primary Dns Suffix  . . . . . . . : 
+   Connection-specific DNS Suffix  . : localdomain
+   IPv4 Address. . . . . . . . . . . : 192.168.208.134(Preferred) 
+   Default Gateway . . . . . . . . . : 192.168.208.2
+   DNS Servers . . . . . . . . . . . : 192.168.208.2
+===== #07 ===== 
+
+---------- C:\DOJO\PROCS.TXT: 146
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+System Idle Process              0 Services                   0          8 K
+System                           4 Services                   0        168 K
+Registry                       100 Services                   0     21,352 K
+smss.exe                       428 Services                   0      1,404 K
+csrss.exe                      620 Services                   0      7,052 K
+csrss.exe                      700 Console                    1     15,180 K
+wininit.exe                    716 Services                   0      9,668 K
+winlogon.exe                   768 Console                    1     16,196 K
+services.exe                   840 Services                   0     10,924 K
+lsass.exe                      860 Services                   0     29,736 K
+svchost.exe                    980 Services                   0     35,748 K
+fontdrvhost.exe               1008 Services                   0      3,960 K
+fontdrvhost.exe               1016 Console                    1      4,804 K
+svchost.exe                    564 Services                   0     17,992 K
+svchost.exe                    936 Services                   0     11,420 K
+dwm.exe                       1052 Console                    1     83,964 K
+svchost.exe                   1156 Services                   0     10,412 K
+svchost.exe                   1180 Services                   0      7,832 K
+svchost.exe                   1308 Services                   0     13,152 K
+svchost.exe                   1316 Services                   0     15,236 K
+svchost.exe                   1432 Services                   0     13,980 K
+svchost.exe                   1444 Services                   0      8,956 K
+svchost.exe                   1452 Services                   0     10,224 K
+svchost.exe                   1532 Services                   0     20,212 K
+svchost.exe                   1600 Services                   0     13,264 K
+svchost.exe                   1680 Services                   0     18,744 K
+WUDFHost.exe                  1760 Services                   0     10,488 K
+svchost.exe                   1780 Services                   0     11,524 K
+svchost.exe                   1824 Services                   0     18,368 K
+svchost.exe                   1836 Services                   0      7,536 K
+Memory Compression            2004 Services                   0     81,472 K
+svchost.exe                   2012 Services                   0     11,556 K
+svchost.exe                   1264 Services                   0     16,148 K
+svchost.exe                   1556 Services                   0     11,600 K
+svchost.exe                   2060 Services                   0     11,028 K
+svchost.exe                   2068 Services                   0     11,192 K
+svchost.exe                   2276 Services                   0     10,256 K
+svchost.exe                   2312 Services                   0     18,172 K
+svchost.exe                   2400 Services                   0     11,116 K
+svchost.exe                   2452 Services                   0     12,384 K
+svchost.exe                   2464 Services                   0      9,880 K
+svchost.exe                   2560 Services                   0     18,796 K
+svchost.exe                   2584 Services                   0     12,960 K
+svchost.exe                   2632 Services                   0     18,728 K
+spoolsv.exe                   2764 Services                   0     19,000 K
+svchost.exe                   2824 Services                   0     22,936 K
+svchost.exe                   2848 Services                   0     10,196 K
+svchost.exe                   2864 Services                   0     21,980 K
+svchost.exe                   3036 Services                   0     51,480 K
+svchost.exe                   3048 Services                   0     15,128 K
+svchost.exe                   3056 Services                   0     24,312 K
+svchost.exe                   2232 Services                   0     12,160 K
+VGAuthService.exe             3080 Services                   0     13,456 K
+svchost.exe                   3092 Services                   0      7,216 K
+MpDefenderCoreService.exe     3112 Services                   0     24,776 K
+svchost.exe                   3120 Services                   0     22,052 K
+vm3dservice.exe               3132 Services                   0      8,840 K
+vmtoolsd.exe                  3104 Services                   0     22,820 K
+wlms.exe                      3176 Services                   0      4,688 K
+svchost.exe                   3224 Services                   0     30,160 K
+MsMpEng.exe                   3320 Services                   0    202,848 K
+svchost.exe                   3508 Services                   0     19,200 K
+vm3dservice.exe               3552 Console                    1      9,600 K
+dllhost.exe                   3968 Services                   0     16,684 K
+svchost.exe                   4000 Services                   0     10,568 K
+WmiPrvSE.exe                  1172 Services                   0     26,540 K
+msdtc.exe                     4100 Services                   0     11,876 K
+svchost.exe                   4604 Services                   0     10,520 K
+AggregatorHost.exe            4872 Services                   0     11,112 K
+NisSrv.exe                    5068 Services                   0     14,448 K
+WmiPrvSE.exe                  2520 Services                   0     29,856 K
+svchost.exe                    928 Services                   0     10,120 K
+svchost.exe                   5424 Services                   0     14,076 K
+DefenderSessionHelper.exe     5548 Console                    1      5,396 K
+sihost.exe                    5572 Console                    1     48,804 K
+svchost.exe                   5612 Console                    1     21,728 K
+svchost.exe                   4720 Console                    1     10,584 K
+svchost.exe                   4668 Console                    1     48,992 K
+taskhostw.exe                 5712 Console                    1     20,120 K
+svchost.exe                   4556 Services                   0     20,028 K
+svchost.exe                   5912 Services                   0     20,128 K
+explorer.exe                  1072 Console                    1    327,848 K
+svchost.exe                   6200 Services                   0     16,040 K
+svchost.exe                   6380 Console                    1     28,928 K
+ShellHost.exe                 6412 Console                    1     40,144 K
+StartMenuExperienceHost.e     6952 Console                    1    142,620 K
+SearchHost.exe                7024 Console                    1    109,460 K
+RuntimeBroker.exe             7116 Console                    1     53,620 K
+svchost.exe                   6220 Console                    1     27,540 K
+Widgets.exe                   6172 Console                    1     52,116 K
+CrossDeviceResume.exe         3264 Console                    1     46,204 K
+msedgewebview2.exe            7588 Console                    1    112,572 K
+svchost.exe                   7664 Services                   0     20,080 K
+msedgewebview2.exe            7672 Console                    1     11,752 K
+msedgewebview2.exe            6268 Console                    1     36,980 K
+msedgewebview2.exe            6336 Console                    1     39,700 K
+msedgewebview2.exe            7544 Console                    1     18,120 K
+msedgewebview2.exe            7680 Console                    1     82,016 K
+ctfmon.exe                    2088 Console                    1     32,012 K
+SearchIndexer.exe             8476 Services                   0     30,396 K
+SecurityHealthSystray.exe     8416 Console                    1     12,920 K
+SecurityHealthService.exe     7440 Services                   0     24,256 K
+svchost.exe                   8652 Services                   0     28,988 K
+svchost.exe                   6180 Services                   0     16,620 K
+svchost.exe                   8548 Services                   0     10,524 K
+svchost.exe                   8672 Services                   0     14,192 K
+svchost.exe                   8140 Services                   0     15,780 K
+svchost.exe                   8580 Services                   0     10,356 K
+svchost.exe                   7788 Services                   0     20,568 K
+svchost.exe                   3396 Services                   0     12,780 K
+svchost.exe                   6124 Services                   0     37,332 K
+vmtoolsd.exe                  2656 Console                    1     22,472 K
+MicrosoftEdgeUpdate.exe       2364 Services                   0      4,540 K
+OneDrive.exe                  1192 Console                    1     78,316 K
+backgroundTaskHost.exe        1820 Console                    1     39,532 K
+svchost.exe                   7616 Services                   0      8,452 K
+ShellExperienceHost.exe       9112 Console                    1     86,424 K
+RuntimeBroker.exe                8 Console                    1     25,940 K
+svchost.exe                   7132 Services                   0     15,640 K
+svchost.exe                   2596 Services                   0     11,336 K
+RuntimeBroker.exe             5888 Console                    1     29,612 K
+cmd.exe                       6232 Console                    1      6,464 K
+conhost.exe                   3044 Console                    1      9,540 K
+OpenConsole.exe               2056 Console                    1     20,280 K
+WindowsTerminal.exe           4956 Console                    1     92,852 K
+RuntimeBroker.exe             8332 Console                    1     13,636 K
+OneDrive.Sync.Service.exe     2184 Console                    1     12,280 K
+WidgetService.exe             8668 Console                    1     36,928 K
+svchost.exe                   2692 Services                   0     12,508 K
+FileCoAuth.exe                  52 Console                    1     31,976 K
+DataExchangeHost.exe          8912 Console                    1     37,112 K
+smartscreen.exe               3992 Console                    1     13,156 K
+svchost.exe                   4744 Services                   0      7,756 K
+audiodg.exe                   5920 Services                   0     15,932 K
+svchost.exe                   4260 Console                    1     15,992 K
+msedge.exe                    8472 Console                    1    142,908 K
+msedge.exe                    1240 Console                    1     12,872 K
+msedge.exe                    1416 Console                    1     40,848 K
+msedge.exe                     360 Console                    1     30,216 K
+msedge.exe                    2044 Console                    1     20,012 K
+msedge.exe                     572 Console                    1     21,212 K
+svchost.exe                   4508 Services                   0      9,648 K
+tasklist.exe                  4536 Console                    1     11,768 K
+
+---------- C:\DOJO\PROCS.TXT: 146
+===== #08 ===== 
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+Notepad.exe                   5856 Console                    1     80,664 K
+ERROR: The process "YOUR_PID" not found.
+===== #09 ===== 
+ERROR disk quota exceeded for user1 
+ERROR disk quota exceeded for user2 
+ERROR disk quota exceeded for user3 
+ERROR disk quota exceeded for user4 
+ERROR disk quota exceeded for user5 
+ERROR disk quota exceeded for user6 
+ERROR disk quota exceeded for user7 
+===== #10 ===== 
+11
+===== #11 ===== 
+Overwrite C:\dojo\backup\app.log? (Yes/No/All): Overwrite C:\dojo\backup\app.log? (Yes/No/All): Overwrite C:\dojo\backup\app.log? (Yes/No/All): Overwrite C:\dojo\backup\app.log? (Yes/No/All): Overwrite C:\dojo\backup\app.log? (Yes/No/All): Overwrite C:\dojo\backup\app.log? (Yes/No/All): 
+        0 file(s) copied.
+Overwrite C:\dojo\backup\app.log? (Yes/No/All): Overwrite C:\dojo\backup\app.log? (Yes/No/All): 
+        0 file(s) copied.
+===== CHALLENGE 11 ===== 
+        1 file(s) copied.
+ Volume in drive C has no label.
+ Volume Serial Number is FA76-E5BD
+
+ Directory of C:\dojo\logs
+
+30/11/2026  04:56             1,071 app.log
+               1 File(s)          1,071 bytes
+               0 Dir(s)  44,506,513,408 bytes free
+ Volume in drive C has no label.
+ Volume Serial Number is FA76-E5BD
+
+ Directory of C:\dojo\backup
+
+30/11/2026  04:56             1,071 app.log
+               1 File(s)          1,071 bytes
+               0 Dir(s)  44,506,513,408 bytes free
+===== CHALLENGE 12 ===== 
+File Not Found
+===== CHALLENGE 13 ===== 
+gateway DOWN
+===== CHALLENGE 14 ===== 
+1:INFO user1 login ok 
+10:INFO user10 login ok 
+11:INFO user11 login ok 
+12:INFO user12 login ok 
+13:INFO user13 login ok 
+14:INFO user14 login ok 
+15:INFO user15 login ok 
+16:INFO user16 login ok 
+17:INFO user17 login ok 
+18:INFO user18 login ok 
+19:INFO user19 login ok 
+31:ERROR disk quota exceeded for user1 
+38:WARN slow response for user1 
+===== CHALLENGE 16 ===== 
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+dwm.exe                       1052 Console                    1     82,340 K
+Memory Compression            2004 Services                   0    115,984 K
+svchost.exe                   3036 Services                   0     62,724 K
+MsMpEng.exe                   3320 Services                   0    337,500 K
+explorer.exe                  1072 Console                    1    374,480 K
+StartMenuExperienceHost.e     6952 Console                    1    131,496 K
+SearchHost.exe                7024 Console                    1    107,012 K
+RuntimeBroker.exe             7116 Console                    1     53,340 K
+msedgewebview2.exe            7588 Console                    1    115,508 K
+msedgewebview2.exe            7680 Console                    1     73,144 K
+svchost.exe                   6124 Services                   0     54,920 K
+OneDrive.exe                  1192 Console                    1     76,864 K
+ShellExperienceHost.exe       9112 Console                    1     81,652 K
+WindowsTerminal.exe           4956 Console                    1     92,468 K
+msedge.exe                    8472 Console                    1    124,728 K
+MoUsoCoreWorker.exe           5052 Services                   0     80,564 K
+svchost.exe                   3836 Services                   0    161,608 K
+===== CHALLENGE 15 ===== 
+95 aidos
+88 dana
+79 timur
+72 zarina
+61 bekzat
+===== CHALLENGE 17 ===== 
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       564
+===== CHALLENGE 19 ===== 
+C:\dojo\errors.txt | 16  
+C:\dojo\hosts-clean.txt | 824  
+C:\dojo\notes.txt | 21  
+C:\dojo\procs.txt | 11312  
+C:\dojo\scores.txt | 51  
+C:\dojo\backup\app.log | 1071  
+C:\dojo\evidence\output-all-challenges.txt | 15821  
+C:\dojo\evidence\screenshots\ch01.png.png | 12727  
+C:\dojo\evidence\screenshots\ch02.png.png | 8411  
+C:\dojo\evidence\screenshots\ch03.png.png | 56867  
+C:\dojo\evidence\screenshots\ch04.png.png | 19327  
+C:\dojo\evidence\screenshots\ch05.png.png | 16102  
+C:\dojo\evidence\screenshots\ch06.png.png | 102837  
+C:\dojo\evidence\screenshots\ch07.png.png | 9877  
+C:\dojo\evidence\screenshots\ch08.png.png | 26177  
+C:\dojo\evidence\screenshots\ch09.png.png | 21357  
+C:\dojo\evidence\screenshots\ch10.png.png | 4204  
+C:\dojo\evidence\screenshots\ch11.png.png | 69033  
+C:\dojo\evidence\screenshots\ch12.png.png | 40479  
+C:\dojo\evidence\screenshots\ch13.png.png | 20867  
+C:\dojo\evidence\screenshots\ch14.png.png | 34797  
+C:\dojo\evidence\screenshots\ch15.png.png | 7150  
+C:\dojo\evidence\screenshots\ch16.png.png | 63086  
+C:\dojo\evidence\screenshots\ch17.png.png | 21602  
+C:\dojo\evidence\screenshots\ch18.png.png | 114066  
+C:\dojo\evidence\screenshots\ch19.png.png | 86392  
+C:\dojo\logs\app.log | 1071  
+===== CHALLENGE 20 ===== 
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : 30 November 2026 10:27:12
+   Source : C:\dojo\logs\
+     Dest : C:\dojo\backup\logs\
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /PURGE /MIR /R:0 /W:0 
+
+------------------------------------------------------------------------------
+
+	  New Dir          2	C:\dojo\logs\
+	    New File  		    1071	app.log100%  
+	    New File  		      19	mirror-test.txt100%  
+	  New Dir          0	C:\dojo\logs\old\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         2         2         0         0         0         0
+   Files :         2         2         0         0         0         0
+   Bytes :     1.0 k     1.0 k         0         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+
+
+   Speed :             218,000 Bytes/sec.
+   Speed :              12.474 MegaBytes/min.
+   Ended : 30 November 2026 10:27:12
+
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : 30 November 2026 10:27:22
+   Source : C:\dojo\logs\
+     Dest : C:\dojo\backup\logs\
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /PURGE /MIR /R:0 /W:0 
+
+------------------------------------------------------------------------------
+
+	                   1	C:\dojo\logs\
+	  *EXTRA File 		      19	mirror-test.txt
+	                   0	C:\dojo\logs\old\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         2         0         2         0         0         0
+   Files :         1         0         1         0         0         1
+   Bytes :     1.0 k         0     1.0 k         0         0        19
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : 30 November 2026 10:27:22
+
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : 30 November 2026 10:27:37
+   Source : C:\dojo\logs\
+     Dest : C:\dojo\backup\logs\
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /PURGE /MIR /R:0 /W:0 
+
+------------------------------------------------------------------------------
+
+	                   1	C:\dojo\logs\
+	                   0	C:\dojo\logs\old\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         2         0         2         0         0         0
+   Files :         1         0         1         0         0         0
+   Bytes :     1.0 k         0     1.0 k         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : 30 November 2026 10:27:37
+
+===== CHALLENGE 16 ===== 
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+Registry                       100 Services                   0     56,240 K
+dwm.exe                       1052 Console                    1     90,404 K
+Memory Compression            2004 Services                   0    188,340 K
+svchost.exe                   3036 Services                   0     51,452 K
+MsMpEng.exe                   3320 Services                   0    292,196 K
+sihost.exe                    5572 Console                    1     51,204 K
+explorer.exe                  1072 Console                    1    396,924 K
+StartMenuExperienceHost.e     6952 Console                    1    122,776 K
+SearchHost.exe                7024 Console                    1    105,692 K
+RuntimeBroker.exe             7116 Console                    1     51,956 K
+msedgewebview2.exe            7588 Console                    1    114,776 K
+msedgewebview2.exe            7680 Console                    1     71,400 K
+OneDrive.exe                  1192 Console                    1     76,368 K
+ShellExperienceHost.exe       9112 Console                    1    105,324 K
+WindowsTerminal.exe           4956 Console                    1     90,936 K
+msedge.exe                    8472 Console                    1    123,368 K
+svchost.exe                   3836 Services                   0    108,416 K
+Photos.exe                    4900 Console                    1    104,764 K
+TiWorker.exe                  1304 Services                   0    512,284 K
+Notepad.exe                   6208 Console                    1     89,876 K
+===== CHALLENGE 18 ===== 
+
+Pinging dojo.test [127.0.0.1] with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+Ping request could not find host dojo.test. Please check the name and try again.
+===== CHALLENGE 18 ===== 
+
+Pinging dojo.test [127.0.0.1] with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+Ping request could not find host dojo.test. Please check the name and try again.
+===== CHALLENGE 03 ===== 
+mkdir C:\dojo\logs\old C:\dojo\backup 
+ Volume in drive C has no label.
+ Volume Serial Number is FA76-E5BD
+
+ Directory of C:\dojo\logs\old
+
+30/11/2026  08:47    <DIR>          .
+30/11/2026  10:27    <DIR>          ..
+               0 File(s)              0 bytes
+
+ Directory of C:\dojo\backup
+
+30/11/2026  10:27    <DIR>          .
+30/11/2026  10:35    <DIR>          ..
+30/11/2026  10:27    <DIR>          logs
+               0 File(s)              0 bytes
+               3 Dir(s)  43,406,524,416 bytes free

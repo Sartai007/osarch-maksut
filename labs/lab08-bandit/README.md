@@ -3,7 +3,7 @@
 Student: Maksut (Sartai007)
 Machine: own laptop (Ubuntu VM in VMware) for the levels; a friend's MacBook (macOS Terminal) for the script, evidence and push
 Date: 08.12.2026
-Status: **work in progress** — levels 0–7 and the script are done; levels 8–12 and the level-5 script run are still to come (resubmission).
+Status: **work in progress** — levels 0–8 and the script are done; levels 9–12 and the level-5 script run are still to come (resubmission).
 
 No passwords are published here.
 
@@ -21,6 +21,7 @@ Each level: `ssh banditN@bandit.labs.overthewire.org -p 2220`, using the passwor
 | 5 → 6 | `find inhere -type f -size 1033c ! -executable` | Searching by properties instead of opening 20 folders; `c` = bytes, `!` negates "executable". |
 | 6 → 7 | `find / -user bandit7 -group bandit6 -size 33c 2>/dev/null` | The file can be anywhere, so search from `/`; `2>/dev/null` hides the "Permission denied" noise on stderr. |
 | 7 → 8 | `grep millionth data.txt` | `grep` prints only the line containing the word. |
+| 8 → 9 | `sort data.txt \| uniq -u` | `uniq` only compares neighbouring lines, so `sort` first puts equal lines next to each other; `uniq -u` then keeps the one line that has no duplicate. |
 
 ### The script: `scripts/bandit.sh`
 
@@ -42,9 +43,9 @@ chmod +x scripts/bandit.sh
 
 ## Result
 
-- Levels 0–7 solved.
+- Levels 0–8 solved.
 - `bandit.sh` is executable, takes the level as an argument, refuses a missing or non-numeric argument, and ShellCheck reports nothing.
-- Still to do: levels 8–12, and a recorded run on level 5 (a second level besides 0).
+- Still to do: levels 9–12, and a recorded run on level 5 (a second level besides 0).
 
 ## What did not work the first time
 
@@ -55,7 +56,7 @@ chmod +x scripts/bandit.sh
    *Lesson:* when a network command fails, first check whether the machine has a network at all (`ip a`, `ping 8.8.8.8`) before blaming the command.
 
 2. **I had to finish and submit from someone else's computer.**
-   *What happened:* I solved levels 0–7 on my own laptop, then left it at the university before the deadline, so I wrote the script, recorded the evidence and pushed from a friend's MacBook.
+   *What happened:* I solved levels 0–8 on my own laptop, then left it at the university before the deadline, so I wrote the script, recorded the evidence and pushed from a friend's MacBook.
    *What went wrong:* my first `git push` failed with `Permission to Sartai007/osarch-maksut.git denied to alishok28` (HTTP 403). Git was using the credentials of the account already logged in on that Mac, not mine. A commit made there would also have carried my friend's name as the author.
    *What I did:* I set a repository-local identity with `git config user.name` / `git config user.email`, checked the author with `git log -1`, logged in to my own account with `gh auth login`, switched to it with `gh auth switch`, and pushed. Afterwards I logged my account out of the friend's machine (`gh auth logout`).
    *Lesson:* on a shared machine, check both identities: who the commit is *authored* by (`git config`) and who is *pushing* (`gh auth status`).

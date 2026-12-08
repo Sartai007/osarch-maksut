@@ -1,0 +1,15 @@
+$ ./scripts/bandit.sh 
+bandit.sh: need exactly one argument, the level number (got 0)
+usage: bandit.sh <level-number>
+exit code: 2
+
+$ ./scripts/bandit.sh abc
+bandit.sh: 'abc' is not a level number (digits only)
+usage: bandit.sh <level-number>
+exit code: 2
+
+$ ./scripts/bandit.sh -1
+bandit.sh: '-1' is not a level number (digits only)
+usage: bandit.sh <level-number>
+exit code: 2
+

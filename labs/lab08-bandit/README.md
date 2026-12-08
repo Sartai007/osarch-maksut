@@ -82,7 +82,7 @@ chmod +x scripts/bandit.sh
    *Lesson:* when a network command fails, first check whether the machine has a network at all (`ip a`, `ping 8.8.8.8`) before blaming the command.
 
 2. **I had to finish and submit from someone else's computer.**
-   *What happened:* I left my laptop, with my notes and passwords, at the university before the deadline, so I redid the levels, wrote the script, recorded the evidence and pushed from a friend's MacBook.
+   *What happened:* I left my laptop, with my notes and passwords, at the university, so I redid the levels, wrote the script, recorded the evidence and pushed from a friend's MacBook.
    *What went wrong:* my first `git push` failed with `Permission to Sartai007/osarch-maksut.git denied to alishok28` (HTTP 403). Git was using the credentials of the account already logged in on that Mac, not mine. A commit made there would also have carried my friend's name as the author.
    *What I did:* I set a repository-local identity with `git config user.name` / `git config user.email`, checked the author with `git log -1`, logged in to my own account with `gh auth login`, switched to it with `gh auth switch`, and pushed. Afterwards I logged my account out of the friend's machine (`gh auth logout`).
    *Lesson:* on a shared machine, check both identities: who the commit is *authored* by (`git config`) and who is *pushing* (`gh auth status`).

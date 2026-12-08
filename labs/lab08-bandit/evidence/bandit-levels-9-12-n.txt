@@ -1,0 +1,36 @@
+# Lab 8 — my terminal session, levels 9 → 13 (friend's MacBook, 08.12.2026)
+# Copied from macOS Terminal. Edits made for publication:
+#   * every Bandit password is replaced with [password removed];
+#   * the identical server banner printed on every login is shortened to one line.
+
+% ssh bandit9@bandit.labs.overthewire.org -p 2220 'strings data.txt | grep =='
+[OverTheWire server banner — omitted]
+bandit9@bandit.labs.overthewire.org's password:
+}7;========== the
+========== password
+========== is
+========== [password removed]
+
+% ssh bandit10@bandit.labs.overthewire.org -p 2220 'base64 -d data.txt'
+[OverTheWire server banner — omitted]
+bandit10@bandit.labs.overthewire.org's password:
+The password is [password removed]
+
+% ssh bandit11@bandit.labs.overthewire.org -p 2220 "tr 'A-Za-z' 'N-ZA-Mn-za-m' < data.txt"
+[OverTheWire server banner — omitted]
+bandit11@bandit.labs.overthewire.org's password:
+The password is [password removed]
+
+% ssh bandit12@bandit.labs.overthewire.org -p 2220 'd=$(mktemp -d); cd "$d"; xxd -r ~/data.txt > f; for i in $(seq 20); do t=$(file -b f); echo "layer $i: $t"; case "$t" in gzip*) mv f f.gz; gzip -d f.gz;; bzip2*) mv f f.bz2; bzip2 -d f.bz2;; *tar*) n=$(tar -xvf f); mv "$n" f;; ASCII*) cat f; break;; esac; done'
+[OverTheWire server banner — omitted]
+bandit12@bandit.labs.overthewire.org's password:
+layer 1: gzip compressed data, was "data2.bin", last modified: Sun Oct 25 13:37:05 2026, max compression, from Unix, original size modulo 2^32 580
+layer 2: bzip2 compressed data, block size = 900k
+layer 3: gzip compressed data, was "data4.bin", last modified: Sun Oct 25 13:37:05 2026, max compression, from Unix, original size modulo 2^32 20480
+layer 4: POSIX tar archive (GNU)
+layer 5: POSIX tar archive (GNU)
+layer 6: bzip2 compressed data, block size = 900k
+layer 7: POSIX tar archive (GNU)
+layer 8: gzip compressed data, was "data9.bin", last modified: Sun Oct 25 13:37:05 2026, max compression, from Unix, original size modulo 2^32 49
+layer 9: ASCII text
+The password is [password removed]

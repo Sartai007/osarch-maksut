@@ -96,6 +96,8 @@ chmod +x scripts/bandit.sh
 ## Evidence
 
 - [scripts/bandit.sh](scripts/bandit.sh) — the script
+- [evidence/bandit-levels-0-8-n.txt](evidence/bandit-levels-0-8-n.txt) — my terminal session for levels 0 → 9, including the failed password attempts (passwords removed)
+- [evidence/bandit-levels-9-12-n.txt](evidence/bandit-levels-9-12-n.txt) — my terminal session for levels 9 → 13, including the layer-by-layer output of level 12 (passwords removed)
 - [evidence/script-run-level-5.txt](evidence/script-run-level-5.txt) — the script connecting to level 5 (recorded with `script`)
 - [evidence/script-run-level-0.txt](evidence/script-run-level-0.txt) — the same script on a second level, 0
 - [evidence/script-run-no-argument.txt](evidence/script-run-no-argument.txt) — refusal with no argument, `abc` and `-1`, each with exit code 2

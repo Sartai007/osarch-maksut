@@ -1,0 +1,57 @@
+# Lab 9 — CMD equivalents
+
+## Question 3 — Recursive directory listing
+
+**PowerShell command:**
+```powershell
+Get-ChildItem -Recurse
+```
+
+**CMD equivalent:**
+```cmd
+dir /S
+```
+
+**Help commands used:**
+1. `help` — displayed the list of built-in CMD commands and short descriptions.
+2. `dir /?` — displayed the DIR command syntax and available switches.
+
+**Relevant CMD help output:**
+```text
+/S  Отображение файлов из указанного каталога и всех его подкаталогов.
+```
+
+**Comparison:** Both commands can list directory contents recursively. CMD's `dir` help does not provide a direct equivalent to PowerShell's `-Depth` parameter.
+
+
+
+## Question 4 — Listing hidden items
+
+**PowerShell command:**
+```powershell
+Get-ChildItem -Hidden
+```
+
+**CMD equivalent:**
+```cmd
+dir /A:H
+```
+
+**Help commands used:**
+1. `help` — displayed the list of built-in CMD commands.
+2. `dir /?` — displayed the DIR syntax and attribute switches.
+
+**Relevant CMD help output:**
+```text
+/A          Отображение файлов с указанными атрибутами.
+H           Скрытые файлы
+```
+
+**Test command:**
+```cmd
+dir /A:H
+```
+
+**Observed result:** The command displayed the hidden `.git` directory in the repository.
+
+**Comparison:** Both commands can display hidden items. The CMD `/A:H` switch filters the directory listing by the Hidden attribute.
